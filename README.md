@@ -52,7 +52,7 @@ Working **OpenCore 1.0.8** EFI for **Huawei MateBook D 16 (`MCLF-X`)** running *
 1. Copy `EFI/` to your ESP partition.
 2. Open `EFI/OC/config.plist` and replace `PlatformInfo -> Generic` placeholders (`SystemSerialNumber`, `MLB`, `SystemUUID`, `ROM`) with values generated for **`MacBookPro16,2`**.
 3. If using `WhateverXe`, install the matching **`WhateverXe-Graphics 0.4.6`** package inside macOS.
-4. Boot OpenCore (`ShowPicker = true`, `Timeout = 10`).
+4. *(Optional)* Install [HuaweiControl](https://github.com/Miemdert/HuaweiWMI-macOS/releases) (and/or `huawei-ctl`) to use `HuaweiWMI.kext` controls (`Fn+P` performance mode, battery charge limits, Fn Lock, fan RPM & temperatures) from the menu bar or Terminal.
 
 ## Credits
 - [Acidanthera](https://github.com/acidanthera) (OpenCorePkg, Lilu, VirtualSMC, AppleALC, RestrictEvents, NVMeFix)
